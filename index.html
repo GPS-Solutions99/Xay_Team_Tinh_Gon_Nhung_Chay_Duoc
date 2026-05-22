@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xây Team Gọn Nhưng Chạy Được - Sprint 21 Ngày Cho Founder SME</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#f4f6fa',
+                            100: '#e5ebf4',
+                            200: '#cbd7ea',
+                            300: '#a3bad9',
+                            400: '#7295c3',
+                            500: '#5174aa',
+                            600: '#3e5b8d',
+                            700: '#334973',
+                            800: '#1d2c49',
+                            900: '#0f172a', /* Deep Navy */
+                            950: '#090d16', /* Darkest Navy */
+                        },
+                        amber: {
+                            500: '#f59e0b', /* Primary Accent Amber */
+                            600: '#d97706',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #090d16;
+            color: #e2e8f0;
+        }
+        .minimal-border {
+            border: 1px solid rgba(226, 232, 240, 0.1);
+        }
+        .focus-gradient:hover {
+            box-shadow: 0 0 25px rgba(245, 158, 11, 0.15);
+            border-color: rgba(245, 158, 11, 0.4);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-navy-950">
+
+    <!-- Top Banner: Urgency & Status -->
+    <div class="bg-gradient-to-r from-navy-900 via-amber-600/20 to-navy-900 border-b border-white/5 py-3 px-4 text-center text-xs md:text-sm font-medium tracking-wide">
+        <span class="inline-flex items-center gap-1.5 text-amber-500">
+            <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+            FOUNDING BETA SPRINT
+        </span>
+        <span class="text-slate-300 ml-2">Đang mở đăng ký cho 20 Founder đầu tiên. Còn lại 7 suất trống.</span>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-navy-950/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <!-- Conceptual Minimal Logo -->
+                <div class="w-8 h-8 rounded bg-gradient-to-br from-amber-500 to-amber-600 flex items-center justify-center text-navy-950 font-extrabold text-sm tracking-tighter">
+                    XT
+                </div>
+                <span class="text-sm font-bold uppercase tracking-wider text-white">Xây Team Gọn</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-wider text-slate-400 uppercase">
+                <a href="#vande" class="hover:text-amber-500 transition-colors">Vấn Đề</a>
+                <a href="#loituan" class="hover:text-amber-500 transition-colors">Lộ Trình</a>
+                <a href="#doituong" class="hover:text-amber-500 transition-colors">Đối Tượng</a>
+                <a href="#chính-sách" class="hover:text-amber-500 transition-colors">Chính Sách</a>
+            </nav>
+            <div>
+                <a href="#dangky" class="inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-navy-950 text-xs font-bold tracking-wider uppercase px-4 py-2.5 rounded transition-all transform active:scale-95 shadow-lg shadow-amber-500/10">
+                    Đăng Ký Ngay
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION: Clean, Typography-focused -->
+    <section class="relative pt-16 pb-20 md:pt-24 md:pb-32 overflow-hidden">
+        <!-- Structural Background Gradients -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-amber-500/5 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute top-10 right-10 w-[300px] h-[300px] bg-blue-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 bg-navy-900 border border-white/10 px-3 py-1 rounded-full text-xs font-semibold tracking-wider text-slate-300 uppercase mb-6">
+                <span class="text-amber-500 font-extrabold">21 Ngày</span> Operations Sprint
+            </div>
+
+            <!-- Title -->
+            <h1 class="text-4xl md:text-6xl font-black text-white tracking-tight leading-none mb-6">
+                Xây Team Gọn<br class="hidden sm:inline"> 
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-500">Nhưng Chạy Được</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-base md:text-xl text-slate-300 font-light max-w-2xl mx-auto leading-relaxed mb-10">
+                21 ngày giúp Founder SME tháo gỡ các nút thắt cổ chai (bottlenecks) trong giao việc, theo dõi hiệu suất và giải phóng bản thân khỏi vận hành vụn vặt của team nhỏ từ 3 - 20 người.
+            </p>
+
+            <!-- Actions -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#dangky" class="w-full sm:w-auto inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold px-8 py-4 rounded transition-all transform active:scale-95 text-sm uppercase tracking-wider shadow-xl shadow-amber-500/10">
+                    Nhận Bản Tin Beta (Chỉ 499k)
+                </a>
+                <a href="#diagnose" class="w-full sm:w-auto inline-flex items-center justify-center bg-navy-900 hover:bg-navy-800 text-white font-semibold px-8 py-4 rounded transition-all text-sm border border-white/10">
+                    Chẩn Đoán Bottleneck Của Bạn
+                </a>
+            </div>
+
+            <!-- Metadata Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 max-w-3xl mx-auto">
+                <div class="bg-navy-900/50 backdrop-blur-sm minimal-border p-4 rounded text-left">
+                    <p class="text-xs text-slate-400 font-medium uppercase tracking-wider mb-1">Thời Lượng</p>
+                    <p class="text-lg font-bold text-white">21 Ngày Beta</p>
+                </div>
+                <div class="bg-navy-900/50 backdrop-blur-sm minimal-border p-4 rounded text-left">
+                    <p class="text-xs text-slate-400 font-medium uppercase tracking-wider mb-1">Tần Suất</p>
+                    <p class="text-lg font-bold text-white">2 Số/Tuần</p>
+                </div>
+                <div class="bg-navy-900/50 backdrop-blur-sm minimal-border p-4 rounded text-left">
+                    <p class="text-xs text-slate-400 font-medium uppercase tracking-wider mb-1">Tài Nguyên</p>
+                    <p class="text-lg font-bold text-white">4 Tools + Sheet</p>
+                </div>
+                <div class="bg-navy-900/50 backdrop-blur-sm minimal-border p-4 rounded text-left">
+                    <p class="text-xs text-slate-400 font-medium uppercase tracking-wider mb-1">Học Thử Nghiệm</p>
+                    <p class="text-lg font-bold text-white">100% Thực Chiến</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIAGNOSTIC WIDGET: "Are you a Bottleneck CEO?" Quiz -->
+    <section id="diagnose" class="py-16 bg-navy-950 border-t border-b border-white/5">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <span class="text-xs text-amber-500 font-bold uppercase tracking-widest">TỰ KIỂM TRA NHANH</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">Bạn đang là "Nút thắt cổ chai" hay là Người vận hành?</h2>
+                <p class="text-sm text-slate-400 mt-2 max-w-lg mx-auto">Chọn những thực tế đang diễn ra trong team 3-20 người của bạn dưới đây để xem chẩn đoán vận hành.</p>
+            </div>
+
+            <div class="bg-navy-900/40 minimal-border p-6 md:p-8 rounded-lg max-w-2xl mx-auto">
+                <!-- Checkboxes Group -->
+                <div class="space-y-4">
+                    <label class="flex items-start gap-3 p-3 rounded hover:bg-white/5 transition-all cursor-pointer">
+                        <input type="checkbox" class="diagnostic-check mt-1 w-4 h-4 rounded text-amber-500 bg-navy-950 border-white/10 focus:ring-amber-500 focus:ring-offset-navy-950" value="25">
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-200 block">Càng tuyển đông càng thấy mệt mỏi</span>
+                            <span class="text-slate-400 text-xs">Việc không bớt đi mà thời gian quản lý, giải quyết xung đột, họp hành và sửa sai tăng gấp đôi.</span>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start gap-3 p-3 rounded hover:bg-white/5 transition-all cursor-pointer">
+                        <input type="checkbox" class="diagnostic-check mt-1 w-4 h-4 rounded text-amber-500 bg-navy-950 border-white/10 focus:ring-amber-500 focus:ring-offset-navy-950" value="25">
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-200 block">Giao việc xong cuối cùng vẫn phải tự sửa</span>
+                            <span class="text-slate-400 text-xs">Nhận về kết quả hời hợt, không đúng ý. Cuối cùng sếp vẫn là người sửa nốt 20% khó nhất để giao khách hàng.</span>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start gap-3 p-3 rounded hover:bg-white/5 transition-all cursor-pointer">
+                        <input type="checkbox" class="diagnostic-check mt-1 w-4 h-4 rounded text-amber-500 bg-navy-950 border-white/10 focus:ring-amber-500 focus:ring-offset-navy-950" value="25">
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-200 block">Nhân sự thụ động "Dí thì chạy, không dí đứng im"</span>
+                            <span class="text-slate-400 text-xs">Nhân viên hoàn toàn thụ động, sáng mở mắt chờ sếp giao việc, tối về sếp chưa duyệt là cả team đứng bánh.</span>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start gap-3 p-3 rounded hover:bg-white/5 transition-all cursor-pointer">
+                        <input type="checkbox" class="diagnostic-check mt-1 w-4 h-4 rounded text-amber-500 bg-navy-950 border-white/10 focus:ring-amber-500 focus:ring-offset-navy-950" value="25">
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-200 block">Hệ thống vận hành chạy bằng "chạy cơm" trong đầu sếp</span>
+                            <span class="text-slate-400 text-xs">Không quy trình, không cấu trúc rõ. Bạn rời công ty quá 3 ngày là mọi thứ rối loạn, inbox reo cháy máy.</span>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Result Box (Dynamic JS) -->
+                <div id="diagnostic-result" class="mt-8 pt-6 border-t border-white/10 text-center hidden">
+                    <p class="text-xs uppercase tracking-widest text-slate-400">Kết quả chẩn đoán của bạn</p>
+                    <div class="flex items-baseline justify-center gap-1 mt-2">
+                        <span id="diagnostic-score" class="text-4xl font-extrabold text-amber-500">0%</span>
+                        <span class="text-sm text-slate-400">Mức Bottleneck</span>
+                    </div>
+                    <p id="diagnostic-desc" class="text-sm font-medium text-slate-200 mt-2 max-w-md mx-auto"></p>
+                    <div class="mt-5">
+                        <a href="#loituan" class="text-xs font-bold text-amber-500 underline uppercase tracking-wider hover:text-amber-400">Xem lộ trình 21 ngày giải cứu ngay &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE NARRATIVE STORY: Empathic, relational style (Asymmetrical Design) -->
+    <section id="vande" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+            <!-- Left: Relatable Narrative Story (65% dynamic width equivalent) -->
+            <div class="lg:col-span-7 flex flex-col justify-center space-y-6">
+                <span class="text-xs text-amber-500 font-extrabold uppercase tracking-widest">NỖI ĐAU KHÔNG CỦA RIÊNG AI</span>
+                <h2 class="text-3xl md:text-4xl font-black text-white tracking-tight leading-tight">
+                    Bạn tuyển thêm nhân sự để đỡ việc, hay để nhận thêm một vai trò mới: "Bảo mẫu cao cấp"?
+                </h2>
+                
+                <div class="space-y-4 text-slate-300 font-light leading-relaxed text-sm md:text-base">
+                    <p>
+                        Ngày bạn tuyển những nhân sự đầu tiên, bạn đã từng mơ về viễn cảnh bộ máy tự vận hành trơn tru, còn mình sẽ có thời gian bước ra ngoài để tập trung lo chiến lược, lo mở rộng và kết nối đối tác. 
+                    </p>
+                    <p class="border-l-2 border-amber-500/40 pl-4 py-1 my-4 italic text-slate-200 bg-white/[0.02]">
+                        Nhưng thực tế mỗi ngày lại giống như một cái bẫy. Sáng mở mắt ra, bạn ngập trong những câu hỏi vụn vặt: "Duyệt cái này thế nào sếp?", "Task này làm tiếp sao sếp?". Chiều tối đến, bạn cắm mặt "dọn rác" và sửa nốt 20% công việc hời hợt cuối cùng để kịp nghiệm thu giao cho khách hàng. Đêm muộn, bạn vẫn phải canh cánh nhắn tin dí từng deadline.
+                    </p>
+                    <p>
+                        Càng tuyển đông người, việc của bạn không hề bớt đi mà thời gian quản lý, giải quyết xung đột nội bộ và sửa sai lại tăng lên gấp đôi. Giao việc hoàn toàn thì sợ hỏng, không giao thì mình kiệt sức. Bạn bỗng nhiên bị mắc kẹt trực tiếp ngay trên chiếc ghế Founder trong chính doanh nghiệp của mình.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right: Sharper, Touch-focused Concept Philosophy Block (35% dynamic width equivalent) -->
+            <div class="lg:col-span-5 flex items-center">
+                <div class="w-full bg-gradient-to-b from-navy-900 to-navy-950 p-8 rounded-lg minimal-border border-t-4 border-t-amber-500 flex flex-col justify-between h-full relative overflow-hidden shadow-xl">
+                    <!-- Subtle Decorative Background Pattern -->
+                    <div class="absolute -top-10 -right-10 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl"></div>
+                    
+                    <div class="space-y-6 relative z-10">
+                        <div class="inline-flex items-center gap-1.5 bg-amber-500/10 text-amber-500 px-3 py-1 rounded text-[10px] font-bold tracking-widest uppercase">
+                            TRIẾT LÝ VẬN HÀNH TINH GỌN
+                        </div>
+                        
+                        <h3 class="text-xl font-extrabold text-white leading-snug">
+                            "Đừng vội copy cách làm của những tập đoàn 500 người."
+                        </h3>
+                        
+                        <p class="text-sm text-slate-300 leading-relaxed font-light">
+                            Ở quy mô team từ 3 đến 20 nhân sự, bạn không cần một team cồng kềnh chuẩn ISO, cũng không cần các mô hình chỉ số KPI phức tạp. 
+                        </p>
+                        <p class="text-sm text-slate-300 leading-relaxed font-light">
+                            Thứ duy nhất bạn cần là <strong class="text-amber-500 font-semibold">SỰ RÕ RÀNG VÀ LINH HOẠT</strong>: Đúng Vai Trò, Rõ Kỳ Vọng, và Minh Bạch Tiến Độ. Khi luồng việc đã thông suốt, tính tự chủ (Ownership) của nhân viên sẽ tự động được kích hoạt mà không cần bạn phải dí từng giờ.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-white/10 pt-6 mt-8 relative z-10 flex items-center justify-between">
+                        <span class="text-xs text-slate-400 font-medium">Sprint 21 Ngày giải cứu Founder</span>
+                        <a href="#loituan" class="text-xs font-bold text-amber-500 hover:text-amber-400 inline-flex items-center gap-1 transition-colors">
+                            Tìm hiểu giải pháp &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAILED SPRINT TIMELINE (Interactive Accordion) -->
+    <section id="loituan" class="py-20 bg-navy-900/30 border-t border-b border-white/5 relative">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-14">
+                <span class="text-xs text-amber-500 font-bold uppercase tracking-widest">SPRINT 21 NGÀY BÀN GIAO THỰC TẾ</span>
+                <h2 class="text-3xl font-extrabold text-white mt-2">Bên trong Bản tin Beta có những gì?</h2>
+                <p class="text-sm text-slate-400 mt-2">Đây không phải khoá học lý thuyết suông. Đây là hành trình phân bổ cụ thể trong 21 ngày với các Template gỡ rối thực chiến.</p>
+            </div>
+
+            <!-- Custom Interactive Timelines -->
+            <div class="space-y-4">
+                <!-- Row 1: Tuần 1 -->
+                <div class="timeline-item bg-navy-900 rounded border border-white/5 overflow-hidden transition-all duration-300">
+                    <button onclick="toggleTimeline(0)" class="w-full text-left p-6 flex items-center justify-between hover:bg-white/5 transition-all">
+                        <div class="flex items-center gap-4">
+                            <span class="bg-amber-500 text-navy-950 font-bold px-3 py-1 text-xs rounded uppercase">Tuần 1</span>
+                            <span class="text-base font-bold text-white">Xác định: Founder Bottleneck nằm ở đâu?</span>
+                        </div>
+                        <span class="timeline-icon text-slate-400 transition-transform duration-300 font-bold text-lg">&plus;</span>
+                    </button>
+                    <div class="timeline-content hidden px-6 pb-6 border-t border-white/5 pt-4 bg-navy-950/40">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-xs font-bold text-amber-500 uppercase tracking-wider mb-2">Nội dung chính:</h4>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    Thiết lập kỳ vọng đúng, cách sử dụng sprint vận hành hiệu quả nhất. Tiến hành lập Bức tranh công việc thực tế: Soi rọi lại từng vị trí xem việc nào sếp đang tự ôm, việc nào team đang nhận nhưng không có tính sở hữu (Ownership), việc nào đang rơi vào khoảng mơ hồ vô lý.
+                                </p>
+                            </div>
+                            <div class="bg-navy-900 p-4 rounded border border-white/5">
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2">Tài nguyên đi kèm:</h4>
+                                <ul class="text-xs text-slate-300 space-y-1.5">
+                                    <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Mini checklist chọn điểm nghẽn ưu tiên</li>
+                                    <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Bảng kiểm toán công việc (Work Audit Template)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2: Tuần 1 -->
+                <div class="timeline-item bg-navy-900 rounded border border-white/5 overflow-hidden transition-all duration-300">
+                    <button onclick="toggleTimeline(1)" class="w-full text-left p-6 flex items-center justify-between hover:bg-white/5 transition-all">
+                        <div class="flex items-center gap-4">
+                            <span class="bg-navy-800 text-amber-500 border border-amber-500/20 font-bold px-3 py-1 text-xs rounded uppercase">Tuần 1</span>
+                            <span class="text-base font-bold text-white">Giao việc sao cho đỡ phải sửa</span>
+                        </div>
+                        <span class="timeline-icon text-slate-400 transition-transform duration-300 font-bold text-lg">&plus;</span>
+                    </button>
+                    <div class="timeline-content hidden px-6 pb-6 border-t border-white/5 pt-4 bg-navy-950/40">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-xs font-bold text-amber-500 uppercase tracking-wider mb-2">Nội dung chính:</h4>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    Phân tích lỗ hổng lớn nhất khiến nhân viên giao nộp sản phẩm sai kỳ vọng. Hướng dẫn cách đóng gói yêu cầu công việc chi tiết bao gồm: định lượng Output rõ ràng, thiết lập tiêu chuẩn nghiệm thu, áp đặt deadline và định danh quyền quyết định (Decision Right) của nhân sự.
+                                </p>
+                            </div>
+                            <div class="bg-navy-900 p-4 rounded border border-white/5">
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2">Tài nguyên đi kèm:</h4>
+                                <ul class="text-xs text-slate-300 space-y-1.5">
+                                    <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Template giao việc 1 trang (BTCV mẫu)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 3: Tuần 2 (1) -->
+                <div class="timeline-item bg-navy-900 rounded border border-white/5 overflow-hidden transition-all duration-300">
+                    <button onclick="toggleTimeline(2)" class="w-full text-left p-6 flex items-center justify-between hover:bg-white/5 transition-all">
+                        <div class="flex items-center gap-4">
+                            <span class="bg-navy-800 text-amber-500 border border-amber-500/20 font-bold px-3 py-1 text-xs rounded uppercase">Tuần 2</span>
+                            <span class="text-base font-bold text-white">Theo dõi tiến độ mà không phải dí từng người</span>
+                        </div>
+                        <span class="timeline-icon text-slate-400 transition-transform duration-300 font-bold text-lg">&plus;</span>
+                    </button>
+                    <div class="timeline-content hidden px-6 pb-6 border-t border-white/5 pt-4 bg-navy-950/40">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-xs font-bold text-amber-500 uppercase tracking-wider mb-2">Nội dung chính:</h4>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    Tháo gỡ hoàn toàn thói quen đi nhắc nhở miệng hằng ngày của sếp. Chuyển giao hệ thống quản lý trực quan bằng Tracking Sheet tối giản. Biết cách phát hiện công việc bị trễ hạn, tìm ra vị trí nghẽn luồng và quy kết trách nhiệm minh bạch trong nhóm nhỏ.
+                                </p>
+                            </div>
+                            <div class="bg-navy-900 p-4 rounded border border-white/5">
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2">Tài nguyên đi kèm:</h4>
+                                <ul class="text-xs text-slate-300 space-y-1.5">
+                                    <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Tracking sheet theo dõi tiến độ team chuyên dụng</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 4: Tuần 2 (2) -->
+                <div class="timeline-item bg-navy-900 rounded border border-white/5 overflow-hidden transition-all duration-300">
+                    <button onclick="toggleTimeline(3)" class="w-full text-left p-6 flex items-center justify-between hover:bg-white/5 transition-all">
+                        <div class="flex items-center gap-4">
+                            <span class="bg-navy-800 text-amber-500 border border-amber-500/20 font-bold px-3 py-1 text-xs rounded uppercase">Tuần 2</span>
+                            <span class="text-base font-bold text-white">Họp ít hơn nhưng ra kết quả rõ hơn</span>
+                        </div>
+                        <span class="timeline-icon text-slate-400 transition-transform duration-300 font-bold text-lg">&plus;</span>
+                    </button>
+                    <div class="timeline-content hidden px-6 pb-6 border-t border-white/5 pt-4 bg-navy-950/40">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-xs font-bold text-amber-500 uppercase tracking-wider mb-2">Nội dung chính:</h4>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    Lý do sâu xa vì sao các cuộc họp kéo dài hằng tiếng đồng hồ nhưng không đưa ra được hành động thiết thực. Tái định nghĩa cuộc họp tuần gọn nhẹ cho team 3-20 người, tập trung vào giải quyết vấn đề thay vì nghe báo cáo tuần dài dòng.
+                                </p>
+                            </div>
+                            <div class="bg-navy-900 p-4 rounded border border-white/5">
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2">Tài nguyên đi kèm:</h4>
+                                <ul class="text-xs text-slate-300 space-y-1.5">
+                                    <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Checklist họp hiệu quả cho vận hành</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 5: Tuần 3 (1) -->
+                <div class="timeline-item bg-navy-900 rounded border border-white/5 overflow-hidden transition-all duration-300">
+                    <button onclick="toggleTimeline(4)" class="w-full text-left p-6 flex items-center justify-between hover:bg-white/5 transition-all">
+                        <div class="flex items-center gap-4">
+                            <span class="bg-navy-800 text-amber-500 border border-amber-500/20 font-bold px-3 py-1 text-xs rounded uppercase">Tuần 3</span>
+                            <span class="text-base font-bold text-white">Báo cáo hằng ngày (Daily Report) tinh gọn</span>
+                        </div>
+                        <span class="timeline-icon text-slate-400 transition-transform duration-300 font-bold text-lg">&plus;</span>
+                    </button>
+                    <div class="timeline-content hidden px-6 pb-6 border-t border-white/5 pt-4 bg-navy-950/40">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-xs font-bold text-amber-500 uppercase tracking-wider mb-2">Nội dung chính:</h4>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    Làm thế nào để sếp có thể nắm rõ 100% tình hình hoạt động của team mà không cần phải can thiệp hay gặng hỏi liên tục. Thiết lập thói quen báo cáo 3-dòng hằng ngày dễ dùng, giúp phát hiện sớm rủi ro công việc của nhân viên trước khi quá muộn.
+                                </p>
+                            </div>
+                            <div class="bg-navy-900 p-4 rounded border border-white/5">
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2">Tài nguyên đi kèm:</h4>
+                                <ul class="text-xs text-slate-300 space-y-1.5">
+                                    <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Mẫu báo cáo hằng ngày tinh gọn hằng ngày</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 6: Tuần 3 (2) -->
+                <div class="timeline-item bg-navy-900 rounded border border-white/5 overflow-hidden transition-all duration-300">
+                    <button onclick="toggleTimeline(5)" class="w-full text-left p-6 flex items-center justify-between hover:bg-white/5 transition-all">
+                        <div class="flex items-center gap-4">
+                            <span class="bg-navy-800 text-amber-500 border border-amber-500/20 font-bold px-3 py-1 text-xs rounded uppercase">Tuần 3</span>
+                            <span class="text-base font-bold text-white">KPI và cơ chế lương hiệu suất đơn giản</span>
+                        </div>
+                        <span class="timeline-icon text-slate-400 transition-transform duration-300 font-bold text-lg">&plus;</span>
+                    </button>
+                    <div class="timeline-content hidden px-6 pb-6 border-t border-white/5 pt-4 bg-navy-950/40">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-xs font-bold text-amber-500 uppercase tracking-wider mb-2">Nội dung chính:</h4>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    Tuyệt đối không áp dụng hệ thống KPI phức tạp ngay từ đầu. Hướng dẫn sếp bắt đầu từ định mức Output rõ ràng, cách định hình tiêu chuẩn định lượng tối giản, tần suất đo lường và cách thiết kế lương khuyến khích động lực của nhân sự.
+                                </p>
+                            </div>
+                            <div class="bg-navy-900 p-4 rounded border border-white/5">
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2">Tài nguyên đi kèm:</h4>
+                                <ul class="text-xs text-slate-300 space-y-1.5">
+                                    <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Khung KPI & Lương hiệu suất phiên bản cơ bản cho SME</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FIT & UNFIT AUDIENCE -->
+    <section id="doituong" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <span class="text-xs text-amber-500 font-bold uppercase tracking-widest">BỘ LỌC ĐỘC GIẢ</span>
+            <h2 class="text-3xl font-extrabold text-white mt-2">Bản tin Beta này có phù hợp với bạn?</h2>
+            <p class="text-sm text-slate-400 mt-2">Chúng tôi không hướng đến việc phục vụ số đông. Hãy đọc kỹ phần phân tách bên dưới trước khi đăng ký.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <!-- Suitable: Updated description to requested format, completely cleaned of markdown styling -->
+            <div class="bg-navy-900/40 p-8 rounded-lg minimal-border border-l-4 border-l-amber-500 relative">
+                <div class="absolute -top-4 -left-4 w-8 h-8 rounded-full bg-amber-500 text-navy-950 flex items-center justify-center font-bold text-sm">✓</div>
+                <h3 class="text-xl font-bold text-white mb-6">Bản tin này dành cho bạn nếu:</h3>
+                <ul class="space-y-4">
+                    <li class="flex gap-3 text-sm">
+                        <span class="text-amber-500 shrink-0 font-extrabold">▶</span>
+                        <span class="text-slate-300">Founder SME, Co-founder vận hành, Business Owner, Founder Startup Early- Stage hoặc Leader đang trực tiếp quản lý team 3-20 người, đã có nhân sự đầu tiên nhưng chưa có hệ thống quản lý rõ. Founder bắt đầu không thể tự làm hết và team cũng chưa tự chạy được.</span>
+                    </li>
+                    <li class="flex gap-3 text-sm">
+                        <span class="text-amber-500 shrink-0 font-extrabold">▶</span>
+                        <span class="text-slate-300">Bạn yêu thích các giải pháp thực tế, có tính áp dụng tức thì dạng sao chép, điền thông tin và áp dụng thẳng vào doanh nghiệp vào ngày hôm sau.</span>
+                    </li>
+                    <li class="flex gap-3 text-sm">
+                        <span class="text-amber-500 shrink-0 font-extrabold">▶</span>
+                        <span class="text-slate-300">Bạn chấp nhận đọc những bài phân tích vận hành sâu, có cấu trúc gãy gọn từ 800 - 1500 chữ thay vì tìm kiếm những bài viết mẹo vặt, chia sẻ hời hợt trên mạng.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Unsuitable -->
+            <div class="bg-navy-900/40 p-8 rounded-lg minimal-border border-l-4 border-l-slate-700 relative">
+                <div class="absolute -top-4 -left-4 w-8 h-8 rounded-full bg-slate-700 text-slate-300 flex items-center justify-center font-bold text-sm">✕</div>
+                <h3 class="text-xl font-bold text-white mb-6">Bản tin này KHÔNG dành cho bạn nếu:</h3>
+                <ul class="space-y-4">
+                    <li class="flex gap-3 text-sm">
+                        <span class="text-slate-500 shrink-0 font-extrabold">▶</span>
+                        <span class="text-slate-400">Bạn là Manager ở các tập đoàn lớn đang muốn tìm kiếm các quy trình nhân sự chuẩn ISO hoặc cấu trúc quản trị Enterprise đa tầng phức tạp.</span>
+                    </li>
+                    <li class="flex gap-3 text-sm">
+                        <span class="text-slate-500 shrink-0 font-extrabold">▶</span>
+                        <span class="text-slate-400">Bạn đang đi tìm các lý thuyết truyền cảm hứng lãnh đạo vĩ mô (Leadership Theory) hay các triết lý tạo động lực rườm rà.</span>
+                    </li>
+                    <li class="flex gap-3 text-sm">
+                        <span class="text-slate-500 shrink-0 font-extrabold">▶</span>
+                        <span class="text-slate-400">Bạn chỉ mua tài nguyên về để cất trữ trong Google Drive mà không thực tế điền file và phối hợp sát sao để tối ưu đội ngũ thực tế.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE PRICING CARD -->
+    <section id="banggia" class="py-20 bg-navy-900/20 border-t border-b border-white/5">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-14">
+                <span class="text-xs text-amber-500 font-bold uppercase tracking-widest">ĐỊNH GIÁ TRỰC QUAN</span>
+                <h2 class="text-3xl font-extrabold text-white mt-2">Mức phí Đầu tư Beta duy nhất</h2>
+                <p class="text-sm text-slate-400 mt-2 max-w-md mx-auto">Chọn gói dịch vụ phù hợp nhất để tự động cập nhật thông tin tại Form Đăng ký bên dưới.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                <!-- Gói Founding (Standard) -->
+                <div id="card-founding" onclick="selectPackage('founding')" class="package-card bg-navy-900 p-8 rounded-lg border-2 border-amber-500 cursor-pointer transition-all duration-300 transform hover:-translate-y-1 relative">
+                    <div class="absolute top-4 right-4 bg-amber-500 text-navy-950 text-[10px] font-black uppercase px-2 py-0.5 rounded tracking-wide">Phổ Biến</div>
+                    <p class="text-sm font-semibold tracking-wider text-slate-400 uppercase mb-2">GÓI FOUNDING BETA</p>
+                    <div class="flex items-baseline gap-2 mb-4">
+                        <span class="text-3xl font-extrabold text-white">499.000đ</span>
+                        <span class="text-xs line-through text-slate-500">699.000đ</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed mb-6 border-b border-white/5 pb-4">
+                        Dành cho 20 Founder đăng ký đầu tiên. Toàn bộ tài liệu, công cụ thực chiến tự áp dụng.
+                    </p>
+                    <ul class="text-xs text-slate-300 space-y-3 mb-8">
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> 4 memo vận hành chuyên sâu gửi qua Email</li>
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Trọn bộ 4 template/checklist đi kèm</li>
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> 1 Tracking Sheet theo dõi tiến độ team</li>
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Nhận email Onboarding & tài nguyên hằng tuần</li>
+                    </ul>
+                    <span class="select-badge w-full inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold text-xs py-3 rounded uppercase tracking-wider transition-all">Đang Chọn</span>
+                </div>
+
+                <!-- Gói Plus -->
+                <div id="card-plus" onclick="selectPackage('plus')" class="package-card bg-navy-900 p-8 rounded-lg border border-white/10 cursor-pointer transition-all duration-300 transform hover:-translate-y-1 relative">
+                    <p class="text-sm font-semibold tracking-wider text-slate-400 uppercase mb-2">GÓI PLUS BETA</p>
+                    <div class="flex items-baseline gap-2 mb-4">
+                        <span class="text-3xl font-extrabold text-white">1.290.000đ</span>
+                        <span class="text-xs line-through text-slate-500">5.000.000đ</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed mb-6 border-b border-white/5 pb-4">
+                        Giới hạn duy nhất 10 người. Dành cho sếp cần đồng hành và giải quyết sâu vấn đề thực tiễn.
+                    </p>
+                    <ul class="text-xs text-slate-300 space-y-3 mb-8">
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Toàn bộ quyền lợi của Gói Founding</li>
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> <strong>01 buổi họp Q&A nhóm</strong> theo tình huống chung</li>
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Đường dẫn tham gia group hỗ trợ riêng</li>
+                        <li class="flex items-center gap-2"><span class="text-amber-500">✓</span> Nhận phản hồi/giải đáp trong 12 giờ</li>
+                    </ul>
+                    <span class="select-badge w-full inline-flex items-center justify-center bg-navy-800 hover:bg-navy-700 text-slate-300 font-bold text-xs py-3 rounded uppercase tracking-wider transition-all">Chọn Gói Này</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE TRANSACTION POLICIES -->
+    <section id="chính-sách" class="py-12 bg-navy-950 text-slate-400 text-xs">
+        <div class="max-w-3xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 border-b border-white/5 pb-10">
+            <div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Chính Sách Hoàn Tiền</h4>
+                <p class="leading-relaxed">
+                    Có thể hoàn trả 100% học phí trong vòng <strong>24 giờ</strong> đầu sau khi nhận Email welcome nếu cảm thấy nội dung không phù hợp với quy mô doanh nghiệp. Chúng tôi sẽ không hoàn tiền sau khi bạn đã được bàn giao các tài nguyên chính của Sprint.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Ranh Giới Hỗ Trợ</h4>
+                <p class="leading-relaxed text-slate-300">
+                    Gói Founding chỉ nhận tài liệu và hướng dẫn áp dụng tổng quát, không bao gồm dịch vụ đánh giá KPI/Lương hay cấu trúc doanh nghiệp riêng biệt. Gói Plus nhận quyền lợi giống gói thường, cộng thêm <strong>01 buổi Zoom Q&A nhóm theo tình huống chung</strong>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE REGISTRATION FORM -->
+    <section id="dangky" class="py-20 bg-gradient-to-b from-navy-950 to-navy-900 relative">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="bg-navy-900 rounded-lg p-6 md:p-10 minimal-border relative overflow-hidden shadow-2xl">
+                <!-- Decorative Blur Glow -->
+                <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-amber-500/10 rounded-full blur-[40px] pointer-events-none"></div>
+
+                <div class="mb-8">
+                    <span class="text-[10px] text-amber-500 font-extrabold uppercase tracking-widest bg-amber-500/10 px-2 py-0.5 rounded">FORM ĐĂNG KÝ ONLINE</span>
+                    <h3 class="text-2xl font-bold text-white mt-2">Bắt đầu tái cấu trúc đội ngũ của bạn</h3>
+                    <p class="text-xs text-slate-400 mt-1">Vui lòng điền đầy đủ các trường thông tin bên dưới để tiến hành thanh toán và nhận tài nguyên nhanh chóng.</p>
+                </div>
+
+                <!-- Registration Form Container -->
+                <form id="registration-form" onsubmit="handleRegistration(event)" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5" for="fullname">Họ và tên <span class="text-amber-500">*</span></label>
+                            <input type="text" id="fullname" required class="w-full bg-navy-950 border border-white/10 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all" placeholder="Nguyễn Văn A">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5" for="phone">Số điện thoại liên hệ <span class="text-amber-500">*</span></label>
+                            <input type="tel" id="phone" required class="w-full bg-navy-950 border border-white/10 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all" placeholder="0912345678">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5" for="email">Email nhận tài liệu <span class="text-amber-500">*</span></label>
+                            <input type="email" id="email" required class="w-full bg-navy-950 border border-white/10 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all" placeholder="ceo@company.com">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5" for="company">Tên doanh nghiệp / Lĩnh vực</label>
+                            <input type="text" id="company" class="w-full bg-navy-950 border border-white/10 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all" placeholder="Agency Marketing, E-commerce...">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5" for="teamsize">Quy mô nhân sự <span class="text-amber-500">*</span></label>
+                            <select id="teamsize" required class="w-full bg-navy-950 border border-white/10 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all">
+                                <option value="" disabled selected class="text-slate-500">Chọn quy mô nhóm</option>
+                                <option value="under3">Dưới 3 nhân sự</option>
+                                <option value="3-10">Từ 3 - 10 nhân sự</option>
+                                <option value="11-20">Từ 11 - 20 nhân sự</option>
+                                <option value="over20">Trên 20 nhân sự</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5" for="package-select">Gói đăng ký <span class="text-amber-500">*</span></label>
+                            <select id="package-select" onchange="syncFromDropdown()" required class="w-full bg-navy-950 border border-white/10 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all">
+                                <option value="founding">Gói Founding Beta — 499.000 VNĐ</option>
+                                <option value="plus">Gói Plus Beta — 1.290.000 VNĐ</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5" for="vande-text">Vấn đề vận hành lớn nhất hiện tại của bạn là gì? <span class="text-amber-500">*</span></label>
+                        <textarea id="vande-text" required rows="3" class="w-full bg-navy-950 border border-white/10 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all" placeholder="Ví dụ: Sếp giao việc xong nhân viên hay làm sai hoặc thiếu chủ động..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold px-8 py-4 rounded transition-all transform active:scale-95 text-sm uppercase tracking-wider">
+                        Xác Nhận & Tiến Hành Thanh Toán
+                    </button>
+                </form>
+
+                <!-- Transaction Overlay Block (Shows post-submission) -->
+                <div id="payment-block" class="hidden mt-8 pt-8 border-t border-white/10 space-y-6">
+                    <div class="text-center p-4 bg-amber-500/10 border border-amber-500/20 rounded">
+                        <p class="text-sm font-bold text-amber-500">✓ Đã nhận thông tin đăng ký thành công!</p>
+                        <p class="text-xs text-slate-300 mt-1">Cảm ơn bạn. Hãy thực hiện chuyển khoản học phí theo thông tin ngân hàng bên dưới để hoàn tất đăng ký.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center bg-navy-950 p-6 rounded border border-white/5">
+                        <div class="space-y-3">
+                            <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2">Thông tin tài khoản:</h4>
+                            <p class="text-sm text-slate-300">Ngân hàng: <span class="text-white font-bold">Techcombank (TCB)</span></p>
+                            <p class="text-sm text-slate-300">Số tài khoản: <span class="text-white font-bold">19035678901234</span></p>
+                            <p class="text-sm text-slate-300">Chủ tài khoản: <span class="text-white font-bold">MAI PHUONG BAO TIN</span></p>
+                            <div class="p-3 bg-navy-900 rounded border border-white/5">
+                                <p class="text-xs text-slate-400">Số tiền cần chuyển:</p>
+                                <p id="price-target" class="text-xl font-black text-amber-500">499.000 VNĐ</p>
+                            </div>
+                            <div class="p-3 bg-navy-900 rounded border border-white/5">
+                                <p class="text-xs text-slate-400">Cú pháp chuyển khoản bắt buộc:</p>
+                                <p id="syntax-target" class="text-base font-black text-amber-500">TEAM Nguyen Van A 0912345678</p>
+                                <p class="text-[10px] text-slate-400 mt-1">Hệ thống quét tự động theo cú pháp này để xác nhận.</p>
+                            </div>
+                        </div>
+
+                        <!-- Simulated Mock QR code -->
+                        <div class="flex flex-col items-center justify-center border-l border-white/5 pl-0 md:pl-6">
+                            <div class="w-40 h-40 bg-white p-2 rounded flex flex-col items-center justify-center relative shadow-lg">
+                                <!-- Mock QR Visual Matrix -->
+                                <div class="w-full h-full bg-slate-100 flex flex-wrap items-center justify-center p-1 relative">
+                                    <div class="absolute inset-2 border-2 border-slate-800"></div>
+                                    <div class="w-10 h-10 bg-slate-800 absolute top-2 left-2"></div>
+                                    <div class="w-10 h-10 bg-slate-800 absolute top-2 right-2"></div>
+                                    <div class="w-10 h-10 bg-slate-800 absolute bottom-2 left-2"></div>
+                                    <div class="w-6 h-6 bg-amber-500 rounded absolute flex items-center justify-center text-[8px] font-black text-navy-950">XT</div>
+                                    <!-- Scattered Blocks -->
+                                    <div class="grid grid-cols-4 gap-2 w-16 h-16 opacity-75">
+                                        <div class="bg-slate-800"></div><div></div><div class="bg-slate-800"></div><div class="bg-slate-800"></div>
+                                        <div></div><div class="bg-slate-800"></div><div></div><div class="bg-slate-800"></div>
+                                        <div class="bg-slate-800"></div><div></div><div class="bg-slate-800"></div><div></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="text-[11px] text-slate-400 mt-2">Quét mã VietQR chuyển khoản nhanh</span>
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-navy-950 rounded border border-white/5 text-center text-xs text-slate-300">
+                        <p>⏱ Email xác nhận, tài nguyên Onboarding và liên kết nhóm riêng sẽ được gửi tự động trong vòng <strong>12 tiếng</strong> sau khi hệ thống khớp lệnh chuyển khoản.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCLAIMER / TRIAL NOTES -->
+    <section class="py-12 bg-navy-950 border-t border-white/5">
+        <div class="max-w-3xl mx-auto px-4 text-center">
+            <span class="text-xs text-amber-500 font-bold uppercase tracking-widest">LƯU Ý VỀ BẢN THỬ NGHIỆM</span>
+            <p class="text-sm text-slate-300 max-w-xl mx-auto leading-relaxed mt-3 font-light">
+                Đây là phiên bản <strong>Beta đầu tiên được thiết kế tối giản trong 21 ngày</strong> để kiểm chứng và giải quyết trực tiếp điểm nghẽn vận hành thực tiễn. Chúng tôi không cam kết sau 21 ngày bộ máy sẽ tự chạy hoàn hảo không cần sếp. Nhưng chắc chắn: Bạn sẽ nắm trong tay cơ chế định hình, khung đo lường tinh gọn nhất để bắt đầu giải tỏa áp lực và thu gọn nhân sự hiệu quả.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 border-t border-white/5 py-8 text-xs text-slate-500 text-center">
+        <div class="max-w-6xl mx-auto px-4 space-y-2">
+            <p>© 2026 Xây Team Gọn Nhưng Chạy Được. All rights reserved.</p>
+            <p>Sản phẩm thông tin chuyên sâu dành riêng cho nhà quản lý và chủ doanh nghiệp SME.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT LOGIC -->
+    <script>
+        // Track Diagnostic Checklist States
+        const checkBoxes = document.querySelectorAll('.diagnostic-check');
+        const resultBox = document.getElementById('diagnostic-result');
+        const scoreSpan = document.getElementById('diagnostic-score');
+        const descPara = document.getElementById('diagnostic-desc');
+
+        checkBoxes.forEach(cb => {
+            cb.addEventListener('change', () => {
+                let score = 0;
+                let activeCount = 0;
+                checkBoxes.forEach(item => {
+                    if(item.checked) {
+                        score += parseInt(item.value);
+                        activeCount++;
+                    }
+                });
+
+                if (activeCount > 0) {
+                    resultBox.classList.remove('hidden');
+                    scoreSpan.innerText = score + '%';
+                    
+                    if (score <= 25) {
+                        descPara.innerText = "Mức độ nghẽn nhẹ. Bạn đã có nền tảng tốt nhưng cần làm sắc bén thêm các quy định giao việc hằng ngày.";
+                    } else if (score <= 50) {
+                        descPara.innerText = "Mức độ nghẽn trung bình. Bộ máy có người nhưng bạn vẫn là trọng tâm gánh vác, cần chuyển giao gấp Bức tranh công việc.";
+                    } else if (score <= 75) {
+                        descPara.innerText = "Mức độ nguy hiểm cao! Hệ thống đang bị phụ thuộc quá lớn vào sếp. Rời tay quá 3 ngày, doanh nghiệp sẽ đứng yên lập tức.";
+                    } else {
+                        descPara.innerText = "Báo động đỏ! Sếp đang đóng vai trò 'Bảo mẫu cao cấp' làm thay việc khó cho nhân viên. Hãy tham gia ngay để giải cứu bản thân.";
+                    }
+                } else {
+                    resultBox.classList.add('hidden');
+                }
+            });
+        });
+
+        // Toggle Timeline Roadmap items (Accordion)
+        function toggleTimeline(index) {
+            const items = document.querySelectorAll('.timeline-item');
+            items.forEach((item, i) => {
+                const content = item.querySelector('.timeline-content');
+                const icon = item.querySelector('.timeline-icon');
+                
+                if (i === index) {
+                    const isHidden = content.classList.contains('hidden');
+                    if (isHidden) {
+                        content.classList.remove('hidden');
+                        icon.innerHTML = '&minus;';
+                        item.classList.add('border-amber-500/30');
+                    } else {
+                        content.classList.add('hidden');
+                        icon.innerHTML = '&plus;';
+                        item.classList.remove('border-amber-500/30');
+                    }
+                } else {
+                    content.classList.add('hidden');
+                    icon.innerHTML = '&plus;';
+                    item.classList.remove('border-amber-500/30');
+                }
+            });
+        }
+
+        // Selected package tracking state
+        let currentPackage = 'founding';
+
+        function selectPackage(pkg) {
+            currentPackage = pkg;
+            
+            const cardFounding = document.getElementById('card-founding');
+            const cardPlus = document.getElementById('card-plus');
+            
+            if (pkg === 'founding') {
+                cardFounding.className = "package-card bg-navy-900 p-8 rounded-lg border-2 border-amber-500 cursor-pointer transition-all duration-300 transform hover:-translate-y-1 relative";
+                cardPlus.className = "package-card bg-navy-900 p-8 rounded-lg border border-white/10 cursor-pointer transition-all duration-300 transform hover:-translate-y-1 relative";
+                
+                cardFounding.querySelector('.select-badge').innerText = "Đang Chọn";
+                cardFounding.querySelector('.select-badge').className = "select-badge w-full inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold text-xs py-3 rounded uppercase tracking-wider transition-all";
+                
+                cardPlus.querySelector('.select-badge').innerText = "Chọn Gói Này";
+                cardPlus.querySelector('.select-badge').className = "select-badge w-full inline-flex items-center justify-center bg-navy-800 hover:bg-navy-700 text-slate-300 font-bold text-xs py-3 rounded uppercase tracking-wider transition-all";
+            } else {
+                cardPlus.className = "package-card bg-navy-900 p-8 rounded-lg border-2 border-amber-500 cursor-pointer transition-all duration-300 transform hover:-translate-y-1 relative";
+                cardFounding.className = "package-card bg-navy-900 p-8 rounded-lg border border-white/10 cursor-pointer transition-all duration-300 transform hover:-translate-y-1 relative";
+                
+                cardPlus.querySelector('.select-badge').innerText = "Đang Chọn";
+                cardPlus.querySelector('.select-badge').className = "select-badge w-full inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold text-xs py-3 rounded uppercase tracking-wider transition-all";
+                
+                cardFounding.querySelector('.select-badge').innerText = "Chọn Gói Này";
+                cardFounding.querySelector('.select-badge').className = "select-badge w-full inline-flex items-center justify-center bg-navy-800 hover:bg-navy-700 text-slate-300 font-bold text-xs py-3 rounded uppercase tracking-wider transition-all";
+            }
+            
+            // Sync with Dropdown select field
+            document.getElementById('package-select').value = pkg;
+        }
+
+        function syncFromDropdown() {
+            const val = document.getElementById('package-select').value;
+            selectPackage(val);
+        }
+
+        // Registration form handle logic
+        function handleRegistration(e) {
+            e.preventDefault();
+            
+            const fullname = document.getElementById('fullname').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const pkgSelect = document.getElementById('package-select').value;
+            
+            const priceTarget = document.getElementById('price-target');
+            const syntaxTarget = document.getElementById('syntax-target');
+            
+            // Set dynamic price text
+            if (pkgSelect === 'founding') {
+                priceTarget.innerText = "499.000 VNĐ";
+            } else {
+                priceTarget.innerText = "1.290.000 VNĐ";
+            }
+            
+            // Set dynamic bank syntax (Format: Tên + sdt)
+            // Strip out diacritics/accents to make bank syntax clear & reliable
+            const cleanName = fullname.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D");
+            syntaxTarget.innerText = (cleanName + " " + phone).toUpperCase();
+            
+            // Unhide payment guide panel
+            document.getElementById('payment-block').classList.remove('hidden');
+            
+            // Scroll smoothly down to payment guidelines
+            document.getElementById('payment-block').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
